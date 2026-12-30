@@ -1,0 +1,1174 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#3b101c">
+
+<title>Sunita Saree Centre | Latur</title>
+
+<style>
+:root {
+    --maroon: #3b101c;
+    --dark: #230811;
+    --gold: #d8b15f;
+    --cream: #fffaf1;
+    --text: #44202a;
+    --muted: #8b7770;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Georgia, "Noto Serif Devanagari", serif;
+    background: var(--cream);
+    color: var(--text);
+}
+
+a {
+    text-decoration: none;
+}
+
+button, input, select {
+    font: inherit;
+}
+
+/* HEADER */
+
+header {
+    background: var(--maroon);
+    color: white;
+    padding: 14px 6%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    box-shadow: 0 3px 15px #0002;
+}
+
+.logo {
+    color: var(--gold);
+    font-size: 21px;
+    font-weight: bold;
+}
+
+.logo small {
+    display: block;
+    font-size: 10px;
+    letter-spacing: 3px;
+    text-align: center;
+    margin-top: 4px;
+}
+
+nav {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+nav a {
+    color: white;
+    font-size: 14px;
+}
+
+nav a:hover {
+    color: var(--gold);
+}
+
+.header-right {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.lang-btn {
+    background: var(--gold);
+    color: var(--dark);
+    border: none;
+    padding: 9px 13px;
+    border-radius: 4px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.menu-btn {
+    display: none;
+    background: transparent;
+    border: 0;
+    color: white;
+    font-size: 27px;
+    cursor: pointer;
+}
+
+/* HERO */
+
+.hero {
+    min-height: 540px;
+    display: flex;
+    align-items: center;
+    padding: 60px 8%;
+    color: white;
+
+    background:
+    linear-gradient(90deg, #230811ed, #23081145),
+    url("https://images.unsplash.com/photo-1610030469983-98e550d6193c?auto=format&fit=crop&w=1600&q=85");
+
+    background-size: cover;
+    background-position: center;
+}
+
+.hero-content {
+    max-width: 590px;
+}
+
+.eyebrow {
+    color: var(--gold);
+    letter-spacing: 4px;
+    font-size: 13px;
+}
+
+.hero h1 {
+    font-size: clamp(38px, 7vw, 67px);
+    margin: 20px 0;
+    line-height: 1.15;
+}
+
+.hero p {
+    line-height: 1.8;
+    font-size: 17px;
+}
+
+.gold-btn {
+    display: inline-block;
+    background: var(--gold);
+    color: var(--dark);
+    padding: 14px 25px;
+    margin-top: 25px;
+    font-weight: bold;
+    border-radius: 3px;
+    border: 1px solid var(--gold);
+}
+
+.gold-btn:hover {
+    background: white;
+}
+
+/* GENERAL SECTIONS */
+
+section {
+    padding: 70px 7%;
+}
+
+.section-title {
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+.section-title h2 {
+    color: var(--maroon);
+    font-size: 34px;
+}
+
+.section-title p {
+    color: var(--muted);
+    margin-top: 10px;
+    line-height: 1.7;
+}
+
+/* CATALOGUE */
+
+.catalogue {
+    background: #fffaf1;
+}
+
+.search-area {
+    max-width: 700px;
+    margin: 0 auto 30px;
+}
+
+.search-area input {
+    width: 100%;
+    padding: 15px;
+    border: 1px solid #d9c6a6;
+    border-radius: 5px;
+    outline: none;
+    background: white;
+    color: var(--text);
+}
+
+.search-area input:focus {
+    border-color: #a77b32;
+}
+
+.filters {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-bottom: 30px;
+}
+
+.filter-btn {
+    background: white;
+    color: var(--maroon);
+    border: 1px solid #d8b15f;
+    border-radius: 25px;
+    padding: 9px 16px;
+    cursor: pointer;
+}
+
+.filter-btn.active,
+.filter-btn:hover {
+    background: var(--maroon);
+    color: white;
+}
+
+.products {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 24px;
+}
+
+.product {
+    background: white;
+    border: 1px solid #eadcc7;
+    border-radius: 8px;
+    overflow: hidden;
+    transition: .3s;
+    box-shadow: 0 3px 12px #00000008;
+}
+
+.product:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 22px #00000016;
+}
+
+.product img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+    background: #eee4d9;
+}
+
+.product-info {
+    padding: 17px;
+}
+
+.product h3 {
+    color: var(--maroon);
+    font-size: 19px;
+    margin-bottom: 8px;
+}
+
+.product p {
+    color: var(--muted);
+    font-size: 14px;
+    line-height: 1.6;
+    min-height: 42px;
+}
+
+.price {
+    color: #95691d;
+    font-size: 20px;
+    font-weight: bold;
+    margin-top: 13px;
+}
+
+.price small {
+    font-size: 11px;
+    color: var(--muted);
+    font-weight: normal;
+}
+
+.enquire-btn {
+    display: block;
+    text-align: center;
+    background: var(--maroon);
+    color: white;
+    padding: 11px;
+    margin-top: 15px;
+    border-radius: 3px;
+    font-size: 14px;
+}
+
+.enquire-btn:hover {
+    background: #64263a;
+}
+
+.no-results {
+    display: none;
+    text-align: center;
+    padding: 35px;
+    color: var(--muted);
+    grid-column: 1 / -1;
+}
+
+/* ABOUT */
+
+.about {
+    background: #f0e4d3;
+}
+
+.about-content {
+    max-width: 800px;
+    margin: auto;
+    text-align: center;
+    font-size: 17px;
+    line-height: 2;
+}
+
+/* HIGHLIGHTS */
+
+.features {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.feature {
+    background: white;
+    text-align: center;
+    border: 1px solid #eadcc7;
+    border-radius: 8px;
+    padding: 28px 15px;
+}
+
+.feature span {
+    font-size: 35px;
+}
+
+.feature h3 {
+    margin: 14px 0 8px;
+    color: var(--maroon);
+}
+
+.feature p {
+    color: var(--muted);
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+/* REVIEWS */
+
+.reviews {
+    background: #f5ebdf;
+}
+
+.review-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.review {
+    background: white;
+    border: 1px solid #eadcc7;
+    padding: 25px;
+    border-radius: 7px;
+}
+
+.stars {
+    color: #c39432;
+    font-size: 20px;
+    margin-bottom: 12px;
+}
+
+.review p {
+    color: #66534c;
+    line-height: 1.7;
+    font-size: 14px;
+}
+
+.review h4 {
+    margin-top: 16px;
+    color: var(--maroon);
+}
+
+.review-note {
+    text-align: center;
+    margin-top: 22px;
+    color: var(--muted);
+    font-size: 12px;
+}
+
+/* CONTACT */
+
+.contact {
+    background: var(--maroon);
+    color: white;
+    text-align: center;
+}
+
+.contact h2 {
+    color: var(--gold);
+    font-size: 34px;
+    margin-bottom: 25px;
+}
+
+.contact p {
+    line-height: 2;
+    margin: 8px;
+}
+
+.map-btn {
+    display: inline-block;
+    background: var(--gold);
+    color: var(--dark);
+    padding: 13px 23px;
+    border-radius: 4px;
+    margin-top: 20px;
+    font-weight: bold;
+}
+
+/* FOOTER */
+
+footer {
+    background: var(--dark);
+    color: #d9c8b9;
+    padding: 25px;
+    text-align: center;
+    line-height: 1.8;
+    font-size: 13px;
+}
+
+/* MOBILE */
+
+@media(max-width: 800px) {
+
+    .menu-btn {
+        display: block;
+    }
+
+    nav {
+        display: none;
+        position: absolute;
+        top: 65px;
+        left: 0;
+        width: 100%;
+        padding: 20px;
+        background: var(--maroon);
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    nav.active {
+        display: flex;
+    }
+
+    .products {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 12px;
+    }
+
+    .product img {
+        height: 175px;
+    }
+
+    .features,
+    .review-grid {
+        grid-template-columns: 1fr;
+    }
+
+    section {
+        padding: 50px 5%;
+    }
+
+    .hero {
+        min-height: 470px;
+    }
+}
+
+@media(max-width: 380px) {
+    .products {
+        grid-template-columns: 1fr;
+    }
+
+    .logo {
+        font-size: 16px;
+    }
+
+    .logo small {
+        font-size: 8px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<!-- HEADER -->
+
+<header>
+
+    <a href="#home" class="logo">
+        SUNITA SAREE CENTRE
+        <small>AZAD CHOWK • LATUR</small>
+    </a>
+
+    <nav id="navbar">
+        <a href="#home" data-en="Home" data-mr="मुख्यपृष्ठ">Home</a>
+        <a href="#collections" data-en="Collections" data-mr="साड्यांचे कलेक्शन">Collections</a>
+        <a href="#about" data-en="About" data-mr="आमच्याबद्दल">About</a>
+        <a href="#reviews" data-en="Reviews" data-mr="ग्राहक अभिप्राय">Reviews</a>
+        <a href="#contact" data-en="Contact" data-mr="संपर्क">Contact</a>
+    </nav>
+
+    <div class="header-right">
+        <button class="lang-btn" onclick="changeLanguage()"
+        id="languageButton">मराठी</button>
+
+        <button class="menu-btn" onclick="toggleMenu()">☰</button>
+    </div>
+
+</header>
+
+
+<!-- HERO SECTION -->
+
+<section class="hero" id="home">
+
+    <div class="hero-content">
+
+        <div class="eyebrow"
+        data-en="WELCOME TO OUR STORE"
+        data-mr="आमच्या दुकानात आपले स्वागत आहे">
+        WELCOME TO OUR STORE
+        </div>
+
+        <h1
+        data-en="Elegance in Every Saree"
+        data-mr="प्रत्येक साडीत सौंदर्याची खासियत">
+        Elegance in Every Saree
+        </h1>
+
+        <p
+        data-en="Discover beautiful traditional Indian sarees. Find your perfect style for every special occasion at Sunita Saree Centre, Latur."
+        data-mr="सुंदर पारंपरिक भारतीय साड्यांचे विविध प्रकार पाहा. प्रत्येक खास प्रसंगासाठी तुमची आवडती साडी निवडा. सुनीता साडी सेंटर, लातूर.">
+        Discover beautiful traditional Indian sarees. Find your perfect style for every special occasion at Sunita Saree Centre, Latur.
+        </p>
+
+        <a href="#collections" class="gold-btn"
+        data-en="EXPLORE COLLECTION"
+        data-mr="साड्यांचे कलेक्शन पाहा">
+        EXPLORE COLLECTION
+        </a>
+
+    </div>
+
+</section>
+
+
+<!-- PRODUCT CATALOGUE -->
+
+<section class="catalogue" id="collections">
+
+    <div class="section-title">
+
+        <h2 data-en="Our Saree Collection"
+        data-mr="आमचे साडी कलेक्शन">
+        Our Saree Collection
+        </h2>
+
+        <p data-en="Find the perfect saree for every occasion"
+        data-mr="प्रत्येक प्रसंगासाठी सुंदर साडी निवडा">
+        Find the perfect saree for every occasion
+        </p>
+
+    </div>
+
+
+    <!-- SEARCH -->
+
+    <div class="search-area">
+
+        <input type="text" id="searchInput"
+        oninput="searchProducts()"
+        placeholder="Search sarees... / साडी शोधा...">
+
+    </div>
+
+
+    <!-- FILTERS -->
+
+    <div class="filters">
+
+        <button class="filter-btn active"
+        onclick="filterProducts('all',this)"
+        data-en="All" data-mr="सर्व">All</button>
+
+        <button class="filter-btn"
+        onclick="filterProducts('silk',this)"
+        data-en="Silk" data-mr="सिल्क">Silk</button>
+
+        <button class="filter-btn"
+        onclick="filterProducts('irkal',this)"
+        data-en="Irkal" data-mr="इरकल">Irkal</button>
+
+        <button class="filter-btn"
+        onclick="filterProducts('wedding',this)"
+        data-en="Wedding" data-mr="लग्नासाठी">Wedding</button>
+
+        <button class="filter-btn"
+        onclick="filterProducts('daily',this)"
+        data-en="Daily Wear" data-mr="रोजच्या वापरासाठी">Daily Wear</button>
+
+    </div>
+
+
+    <!-- PRODUCTS -->
+
+    <div class="products" id="productList">
+
+
+        <div class="product" data-category="silk"
+        data-search="silk saree सिल्क साडी">
+
+            <img src="https://images.unsplash.com/photo-1610030469983-98e550d6193c?auto=format&fit=crop&w=700&q=80"
+            alt="Silk saree">
+
+            <div class="product-info">
+
+                <h3 data-en="Silk Saree"
+                data-mr="सिल्क साडी">Silk Saree</h3>
+
+                <p data-en="Elegant traditional silk collection."
+                data-mr="सुंदर पारंपरिक सिल्क साडी कलेक्शन.">
+                Elegant traditional silk collection.
+                </p>
+
+                <div class="price">₹1,499
+                    <small data-en="Sample price"
+                    data-mr="नमुना किंमत">Sample price</small>
+                </div>
+
+                <a href="#contact" class="enquire-btn"
+                data-en="Enquire Now"
+                data-mr="चौकशी करा">Enquire Now</a>
+
+            </div>
+        </div>
+
+
+        <div class="product" data-category="irkal"
+        data-search="irkal saree इरकल साडी">
+
+            <img src="https://images.unsplash.com/photo-1583391733981-8498404e6d31?auto=format&fit=crop&w=700&q=80"
+            alt="Irkal saree">
+
+            <div class="product-info">
+
+                <h3 data-en="Irkal Saree"
+                data-mr="इरकल साडी">Irkal Saree</h3>
+
+                <p data-en="Beautiful traditional Irkal designs."
+                data-mr="आकर्षक पारंपरिक इरकल डिझाईन्स.">
+                Beautiful traditional Irkal designs.
+                </p>
+
+                <div class="price">₹999
+                    <small data-en="Sample price"
+                    data-mr="नमुना किंमत">Sample price</small>
+                </div>
+
+                <a href="#contact" class="enquire-btn"
+                data-en="Enquire Now"
+                data-mr="चौकशी करा">Enquire Now</a>
+
+            </div>
+        </div>
+
+
+        <div class="product" data-category="wedding"
+        data-search="wedding bridal saree लग्नाची साडी">
+
+            <img src="https://images.unsplash.com/photo-1617627143750-d86bc21e42bb?auto=format&fit=crop&w=700&q=80"
+            alt="Wedding saree">
+
+            <div class="product-info">
+
+                <h3 data-en="Wedding Saree"
+                data-mr="लग्नाची साडी">Wedding Saree</h3>
+
+                <p data-en="Special sarees for wedding occasions."
+                data-mr="लग्न समारंभासाठी खास साड्या.">
+                Special sarees for wedding occasions.
+                </p>
+
+                <div class="price">₹2,499
+                    <small data-en="Sample price"
+                    data-mr="नमुना किंमत">Sample price</small>
+                </div>
+
+                <a href="#contact" class="enquire-btn"
+                data-en="Enquire Now"
+                data-mr="चौकशी करा">Enquire Now</a>
+
+            </div>
+        </div>
+
+
+        <div class="product" data-category="daily"
+        data-search="daily wear cotton saree रोजची साडी कॉटन">
+
+            <img src="https://images.unsplash.com/photo-1610030469668-8e9f641aaf7c?auto=format&fit=crop&w=700&q=80"
+            alt="Daily wear saree">
+
+            <div class="product-info">
+
+                <h3 data-en="Daily Wear Saree"
+                data-mr="रोजच्या वापरासाठी साडी">
+                Daily Wear Saree
+                </h3>
+
+                <p data-en="Comfortable everyday saree styles."
+                data-mr="रोजच्या वापरासाठी आरामदायक साड्या.">
+                Comfortable everyday saree styles.
+                </p>
+
+                <div class="price">₹599
+                    <small data-en="Sample price"
+                    data-mr="नमुना किंमत">Sample price</small>
+                </div>
+
+                <a href="#contact" class="enquire-btn"
+                data-en="Enquire Now"
+                data-mr="चौकशी करा">Enquire Now</a>
+
+            </div>
+        </div>
+
+
+        <div class="product" data-category="silk"
+        data-search="designer silk saree डिझायनर साडी">
+
+            <img src="https://images.unsplash.com/photo-1609357605129-26f69add5d6e?auto=format&fit=crop&w=700&q=80"
+            alt="Designer saree">
+
+            <div class="product-info">
+
+                <h3 data-en="Designer Saree"
+                data-mr="डिझायनर साडी">Designer Saree</h3>
+
+                <p data-en="Stylish designs for special occasions."
+                data-mr="खास प्रसंगांसाठी आकर्षक डिझाईन्स.">
+                Stylish designs for special occasions.
+                </p>
+
+                <div class="price">₹1,799
+                    <small data-en="Sample price"
+                    data-mr="नमुना किंमत">Sample price</small>
+                </div>
+
+                <a href="#contact" class="enquire-btn"
+                data-en="Enquire Now"
+                data-mr="चौकशी करा">Enquire Now</a>
+
+            </div>
+        </div>
+
+
+        <div class="product" data-category="daily"
+        data-search="traditional saree पारंपरिक साडी">
+
+            <img src="https://images.unsplash.com/photo-1610189021959-6e9d3c1f8b3a?auto=format&fit=crop&w=700&q=80"
+            alt="Traditional saree">
+
+            <div class="product-info">
+
+                <h3 data-en="Traditional Saree"
+                data-mr="पारंपरिक साडी">Traditional Saree</h3>
+
+                <p data-en="Classic traditional Indian styles."
+                data-mr="भारतीय पारंपरिक साड्यांचे प्रकार.">
+                Classic traditional Indian styles.
+                </p>
+
+                <div class="price">₹899
+                    <small data-en="Sample price"
+                    data-mr="नमुना किंमत">Sample price</small>
+                </div>
+
+                <a href="#contact" class="enquire-btn"
+                data-en="Enquire Now"
+                data-mr="चौकशी करा">Enquire Now</a>
+
+            </div>
+        </div>
+
+
+        <div class="no-results" id="noResults"
+        data-en="No sarees found. Try another search."
+        data-mr="साडी सापडली नाही. दुसरे नाव शोधा.">
+        No sarees found. Try another search.
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ABOUT -->
+
+<section class="about" id="about">
+
+    <div class="section-title">
+
+        <h2 data-en="About Our Store"
+        data-mr="आमच्या दुकानाबद्दल">
+        About Our Store
+        </h2>
+
+        <p data-en="Tradition, beauty and elegance"
+        data-mr="परंपरा, सौंदर्य आणि आकर्षकता">
+        Tradition, beauty and elegance
+        </p>
+
+    </div>
+
+    <div class="about-content">
+
+        <p data-en="Welcome to Sunita Saree Centre, your destination for beautiful traditional Indian sarees in Latur. Explore a variety of collections including silk sarees and traditional Irkal sarees."
+        data-mr="सुनीता साडी सेंटरमध्ये आपले स्वागत आहे. लातूरमधील सुंदर पारंपरिक भारतीय साड्यांसाठी आपले आवडते ठिकाण. येथे सिल्क साड्या आणि पारंपरिक इरकल साड्यांचे विविध प्रकार पाहा.">
+
+        Welcome to Sunita Saree Centre, your destination for beautiful traditional Indian sarees in Latur. Explore a variety of collections including silk sarees and traditional Irkal sarees.
+
+        </p>
+
+        <br>
+
+        <p data-en="Our aim is to bring beautiful designs and traditional styles together for every occasion."
+        data-mr="प्रत्येक खास प्रसंगासाठी सुंदर डिझाईन्स आणि पारंपरिक शैली उपलब्ध करून देणे हे आमचे उद्दिष्ट आहे.">
+
+        Our aim is to bring beautiful designs and traditional styles together for every occasion.
+
+        </p>
+
+    </div>
+
+</section>
+
+
+<!-- WHY CHOOSE US -->
+
+<section>
+
+    <div class="section-title">
+
+        <h2 data-en="Why Choose Us?"
+        data-mr="आम्हाला का निवडाल?">
+        Why Choose Us?
+        </h2>
+
+        <p data-en="Making every occasion special"
+        data-mr="प्रत्येक प्रसंग खास बनवण्यासाठी">
+        Making every occasion special
+        </p>
+
+    </div>
+
+    <div class="features">
+
+        <div class="feature">
+            <span>👑</span>
+            <h3 data-en="Traditional Designs"
+            data-mr="पारंपरिक डिझाईन्स">
+            Traditional Designs
+            </h3>
+            <p data-en="Beautiful Indian traditional collections."
+            data-mr="सुंदर भारतीय पारंपरिक साड्या.">
+            Beautiful Indian traditional collections.
+            </p>
+        </div>
+
+        <div class="feature">
+            <span>✨</span>
+            <h3 data-en="Beautiful Variety"
+            data-mr="सुंदर विविधता">
+            Beautiful Variety
+            </h3>
+            <p data-en="Different saree styles and designs."
+            data-mr="साड्यांचे विविध प्रकार आणि डिझाईन्स.">
+            Different saree styles and designs.
+            </p>
+        </div>
+
+        <div class="feature">
+            <span>❤️</span>
+            <h3 data-en="Customer Care"
+            data-mr="ग्राहक सेवा">
+            Customer Care
+            </h3>
+            <p data-en="Friendly service for every customer."
+            data-mr="प्रत्येक ग्राहकासाठी आपुलकीची सेवा.">
+            Friendly service for every customer.
+            </p>
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- CUSTOMER REVIEWS -->
+
+<section class="reviews" id="reviews">
+
+    <div class="section-title">
+
+        <h2 data-en="Customer Reviews"
+        data-mr="ग्राहकांचे अभिप्राय">
+        Customer Reviews
+        </h2>
+
+        <p data-en="Your trust means everything to us"
+        data-mr="तुमचा विश्वास आमच्यासाठी महत्त्वाचा आहे">
+        Your trust means everything to us
+        </p>
+
+    </div>
+
+    <div class="review-grid">
+
+        <div class="review">
+
+            <div class="stars">★★★★★</div>
+
+            <p data-en="Sample review: Beautiful saree collection and traditional designs."
+            data-mr="नमुना अभिप्राय: सुंदर साड्यांचे कलेक्शन आणि पारंपरिक डिझाईन्स.">
+            Sample review: Beautiful saree collection and traditional designs.
+            </p>
+
+            <h4>Sample Customer 1</h4>
+
+        </div>
+
+
+        <div class="review">
+
+            <div class="stars">★★★★★</div>
+
+            <p data-en="Sample review: A nice variety of sarees for different occasions."
+            data-mr="नमुना अभिप्राय: विविध प्रसंगांसाठी साड्यांचे छान प्रकार.">
+            Sample review: A nice variety of sarees for different occasions.
+            </p>
+
+            <h4>Sample Customer 2</h4>
+
+        </div>
+
+
+        <div class="review">
+
+            <div class="stars">★★★★★</div>
+
+            <p data-en="Sample review: A lovely traditional saree shopping experience."
+            data-mr="नमुना अभिप्राय: पारंपरिक साडी खरेदीचा सुंदर अनुभव.">
+            Sample review: A lovely traditional saree shopping experience.
+            </p>
+
+            <h4>Sample Customer 3</h4>
+
+        </div>
+
+    </div>
+
+    <p class="review-note"
+    data-en="Demonstration reviews only. Replace these with genuine customer feedback."
+    data-mr="हे फक्त नमुना अभिप्राय आहेत. येथे खऱ्या ग्राहकांचे अभिप्राय जोडा.">
+
+    Demonstration reviews only. Replace these with genuine customer feedback.
+
+    </p>
+
+</section>
+
+
+<!-- CONTACT -->
+
+<section class="contact" id="contact">
+
+    <h2 data-en="Visit Our Store"
+    data-mr="आमच्या दुकानाला भेट द्या">
+    Visit Our Store
+    </h2>
+
+    <p><strong>Sunita Saree Centre</strong></p>
+
+    <p data-en="📍 Azad Chowk, Latur, Maharashtra"
+    data-mr="📍 आझाद चौक, लातूर, महाराष्ट्र">
+    📍 Azad Chowk, Latur, Maharashtra
+    </p>
+
+    <p data-en="📞 Phone: 9503662400"
+    data-mr="📞 फोन: 9503662400">
+    📞 Phone: 9503662400
+    </p>
+
+    <p data-en="🕒 Opening Hours: 9:30a.m. to 8:30p.m."
+    data-mr="🕒 वेळ: 9:30a.m. to 8:30p.m.">
+    🕒 Opening Hours: 9:30a.m. to 8:30p.m.
+    </p>
+
+    <a class="map-btn"
+    href="https://www.google.com/maps/search/?api=1&query=Azad+Chowk+Latur"
+    target="_blank">
+
+    <span data-en="FIND US ON MAP"
+    data-mr="नकाशावर आम्हाला शोधा">
+    FIND US ON MAP
+    </span>
+
+    </a>
+
+</section>
+
+
+<!-- FOOTER -->
+
+<footer>
+
+    <p><strong>SUNITA SAREE CENTRE</strong></p>
+
+    <p data-en="Azad Chowk, Latur, Maharashtra"
+    data-mr="आझाद चौक, लातूर, महाराष्ट्र">
+    Azad Chowk, Latur, Maharashtra
+    </p>
+
+    <p>© 2026 Sunita Saree Centre. All Rights Reserved.</p>
+
+    <p data-en="Website designed with ❤️ in Latur"
+    data-mr="लातूरमध्ये ❤️ सह तयार केलेली वेबसाइट">
+    Website designed with ❤️ in Latur
+    </p>
+
+</footer>
+
+
+<!-- JAVASCRIPT -->
+
+<script>
+
+// LANGUAGE SWITCH
+
+let currentLanguage = "en";
+
+function changeLanguage() {
+
+    currentLanguage =
+    currentLanguage === "en" ? "mr" : "en";
+
+    document.documentElement.lang =
+    currentLanguage === "mr" ? "mr" : "en";
+
+    document.querySelectorAll("[data-en]").forEach(element => {
+
+        element.textContent =
+        element.getAttribute("data-" + currentLanguage);
+
+    });
+
+    document.getElementById("languageButton").textContent =
+    currentLanguage === "en" ? "मराठी" : "English";
+
+    document.getElementById("searchInput").placeholder =
+    currentLanguage === "en"
+    ? "Search sarees... / साडी शोधा..."
+    : "साडी शोधा... / Search sarees...";
+
+}
+
+
+// MOBILE MENU
+
+function toggleMenu() {
+
+    document.getElementById("navbar")
+    .classList.toggle("active");
+
+}
+
+
+// SEARCH PRODUCTS
+
+function searchProducts() {
+
+    let search =
+    document.getElementById("searchInput")
+    .value.toLowerCase().trim();
+
+    let products =
+    document.querySelectorAll(".product");
+
+    let count = 0;
+
+    products.forEach(product => {
+
+        let name =
+        product.innerText.toLowerCase();
+
+        let keywords =
+        product.getAttribute("data-search").toLowerCase();
+
+        let match =
+        name.includes(search) ||
+        keywords.includes(search);
+
+        product.style.display =
+        match ? "block" : "none";
+
+        if(match) count++;
+
+    });
+
+    document.getElementById("noResults")
+    .style.display = count === 0 ? "block" : "none";
+
+}
+
+
+// CATEGORY FILTER
+
+function filterProducts(category, button) {
+
+    let products =
+    document.querySelectorAll(".product");
+
+    let count = 0;
+
+    products.forEach(product => {
+
+        let match =
+        category === "all" ||
+        product.getAttribute("data-category") === category;
+
+        product.style.display =
+        match ? "block" : "none";
+
+        if(match) count++;
+
+    });
+
+    document.querySelectorAll(".filter-btn")
+    .forEach(btn => btn.classList.remove("active"));
+
+    button.classList.add("active");
+
+    document.getElementById("searchInput").value = "";
+
+    document.getElementById("noResults")
+    .style.display = count === 0 ? "block" : "none";
+
+}
+
+</script>
+
+</body>
+</html>
